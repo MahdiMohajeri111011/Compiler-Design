@@ -1,0 +1,10 @@
+var total = (10 + 20) * (30 - 5) / 2;
+int offset = -4;
+var ratio = 3.14;
+if ((total + offset) >= 100) {
+    print((total - offset) * 2);
+} else if (total <= 50) {
+    print(ratio);
+} else {
+    print(0);
+}

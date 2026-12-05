@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbitlang"
+version = "0.1.0"
+description = "OrbitLang Lexical Analyzer (DFA) and LL(1) Syntax Analyzer"
+authors = [
+    { name = "Mahdi Mohajeri" }
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+orbit = "orbit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["orbit", "orbit.*"]
